@@ -1,0 +1,57 @@
+Shūkan Extensions
+=================
+
+This repository redistributes, unmodified, one prebuilt Mihon extension:
+
+  Komga extension 1.6.76 (versionCode 106076, package eu.kanade.tachiyomi.extension.all.komga)
+  File:     komga/tachiyomi-all.komga-v1.6.76.jar
+  SHA-256:  3fbd389f68fbf2fa5601b5e5ff06b3a9edc20ebe01583b2c9de4b72a667923dc
+  Source:   https://github.com/keiyoushi/extensions-source/tree/402e7d930f1cbc30c883ed23f151fe7af2ed906a/src/all/komga
+  Built by: https://github.com/keiyoushi/extensions/releases/tag/402e7d9-0
+            (original download: https://github.com/keiyoushi/extensions/releases/download/402e7d9-0/tachiyomi-all.komga-v1.6.76.jar)
+  Signer:   SHA-256 of the signing certificate 9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2
+  Licence:  Apache License 2.0 (see LICENSE)
+
+  Copyright 2015 Javier Tomás and the extensions-source contributors.
+  Licensed under the Apache License, Version 2.0.
+
+The extension jar includes these Apache-2.0 libraries, whose notices follow:
+
+  Apache Commons Text 1.11.0
+  Copyright 2014-2023 The Apache Software Foundation
+
+  Apache Commons Lang 3.13.0
+  Copyright 2001-2023 The Apache Software Foundation
+
+  This product includes software developed at
+  The Apache Software Foundation (https://www.apache.org/).
+
+The icon komga/icon.png is the Komga logo, taken from the extension's resources
+(src/all/komga/res/mipmap-xhdpi/ic_launcher.png at the same upstream commit).
+Komga is distributed under the MIT License:
+
+  MIT License
+  
+  Copyright (c) 2019 Gauthier Roebroeck
+  
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+  
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+  
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+This repository is not affiliated with Komga, Mihon or the upstream extension
+maintainers. Komga is a media server; this extension only connects to Komga
+servers the user configures.

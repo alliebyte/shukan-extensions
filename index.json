@@ -1,0 +1,29 @@
+{
+  "name": "Shūkan Extensions",
+  "badgeLabel": "SHK",
+  "signingKey": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2",
+  "contact": {
+    "website": "https://github.com/alliebyte/shukan-extensions"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Komga",
+        "packageName": "eu.kanade.tachiyomi.extension.all.komga",
+        "resources": {
+          "iconUrl": "https://raw.githubusercontent.com/alliebyte/shukan-extensions/main/komga/icon.png",
+          "jarUrl": "https://raw.githubusercontent.com/alliebyte/shukan-extensions/main/komga/tachiyomi-all.komga-v1.6.76.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106076",
+        "versionName": "1.6.76",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          { "id": "4508733312114627536", "name": "Komga", "language": "all", "homeUrl": "https://127.0.0.1:25600" },
+          { "id": "8074481155021144106", "name": "Komga (2)", "language": "all", "homeUrl": "https://127.0.0.1:25600" },
+          { "id": "5132811728275817394", "name": "Komga (3)", "language": "all", "homeUrl": "https://127.0.0.1:25600" }
+        ]
+      }
+    ]
+  }
+}
